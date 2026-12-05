@@ -1,1 +1,0 @@
-import{e as s}from"./chrome-DvrMVul2.js";const t=e=>s(e)&&s(e).img||{},o=e=>t(e).poster||"/media/arena.jpg",p=e=>t(e).wide||t(e).poster||"/media/arena.jpg",r=e=>t(e).pov||"/media/pov/generica.jpg",n=e=>/^https?:/.test(t(e).poster||"");export{p as a,r as b,o as c,n as e};
